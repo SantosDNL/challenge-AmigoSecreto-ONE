@@ -14,7 +14,7 @@ Este projeto foi desenvolvido como parte de um desafio de aula. A aplicação pe
 
 <h2> Clone o repositório: </h2>
 
-git clone https://github.com/seu-usuario/amigo-secreto.git
+git clone https://github.com/SantosDNL/amigo-secreto.git
 
 <h2> Tecnologias utilizadas </h2>
 
